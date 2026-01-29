@@ -21,7 +21,7 @@
 - [Continuum Model](Continuum-Model)
 
 **Creation & Origins**
-- [Literal Programmatic Intervention](Literal-Programmatic-Intervention)
+- [LPI Framework](Literal-Programmatic-Intervention)
 - [Hydrotectonic Collapse](Hydrotectonic-Collapse-Model)
 
 **Apologetics**
@@ -29,6 +29,7 @@
 - [Young Adult's Guide](Young-Adults-Defense-Guide)
 
 **Reference**
+- [Methodology](Methodology)
 - [Glossary](Glossary)
 - [About](About)
 - [Resources](Resources)

@@ -1,128 +1,182 @@
 # Christian Designism
 
-Christian Designism is an integrated apologetic framework combining Logic Realism Theory, presuppositional apologetics, and design arguments into a coherent worldview defense.
+**God of the System: A Progressive Research Programme**
 
-## Overview
+*Full document: [god_of_the_system_revised.md](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/Christian-Designism/god_of_the_system_revised.md)*
 
-Rather than treating apologetic arguments as isolated proofs, Christian Designism presents them as interconnected facets of a unified rational structure — one that finds its ultimate ground in the Christian God as Logos.
+---
 
-## Core Integration
+## Abstract
 
-### Logic + Presupposition + Design
+Christian Designism is a theistic research programme grounded in the theological framework of Scripture. Central to this framework is **Literal Programmatic Intervention (LPI)**: the view that God acts through designed, law-governed processes with scheduled interventions (Creation, Flood) that operate programmatically rather than as arbitrary disruptions.
 
-**Logic Realism (LRT):**
-- L₃ as ontological constraints
-- Necessary rational structure of reality
-- Points to Logos as ground
+Unlike generic theism or bare Intelligent Design, Christian Designism generates **specific predictions** from biblical texts and Christian doctrine.
 
-**Presuppositionalism (Van Til):**
-- Christian theism as precondition for intelligibility
-- Transcendental argument structure
-- Impossibility of the contrary
+---
 
-**Design Arguments:**
-- Fine-tuning of physical constants
-- Biological complexity
-- Information in DNA
+## From "God of the Gaps" to "God of the System"
 
-**Integration:** These are not three separate arguments but three windows into the same reality — a reality whose rational structure (logic), necessary ground (presupposition), and evident design all point to the God who is Logos.
+### The Distinction
 
-## The LPI Framework
+**God of the Gaps:**
+- "We don't know how X happened, therefore miracle"
+- Reactive, knowledge-driven appeal
+- Shrinks as science advances
 
-**L**ogic — **P**resupposition — **I**ntelligent Design
+**God of the System:**
+- God is the architect of the entire lawful, intelligible order
+- Laws themselves express divine design
+- Occasional interventions fit within a unified, intentional structure
+- Does not shrink — it grounds the whole
 
-### L: Logic as Foundation
+---
 
-From [Logic Realism Theory](Logic-Realism-Theory):
-- L₃ governs what can be instantiated
-- Logic is not a human invention but a discovery
-- The rational structure of reality requires a rational ground
+## The Lakatosian Framework
 
-### P: Presuppositional Method
+Christian Designism is evaluated using Imre Lakatos's methodology of research programmes:
 
-From Van Til and Reformed epistemology:
-- All reasoning presupposes a worldview
-- Christian theism uniquely grounds the preconditions of intelligibility
-- Competing worldviews borrow from Christian capital
+### Hard Core
 
-### I: Intelligent Design Evidence
+Protected assumptions defining the programme:
+- God exists and acts in history
+- Scripture is reliable divine testimony
+- Creation and Flood were historical events
+- The Logos grounds logical coherence
 
-From observation of nature:
-- Fine-tuning of cosmological constants
-- Specified complexity in biology
-- Information-rich systems (DNA, cellular machinery)
+### Protective Belt
 
-## Distinctives
+Adjustable auxiliary hypotheses:
+- Specific mechanisms (Hydrotectonic Collapse)
+- Chronological details
+- Scientific models compatible with the core
 
-### Not Just "God of the Gaps"
+### Progressive vs. Degenerating
 
-Christian Designism does not merely insert God where science has gaps. Rather:
-- Logic grounds all science (not a gap but a foundation)
-- Presupposition grounds all reasoning (transcendental, not evidential gap)
-- Design is positive evidence, not argument from ignorance
+**Progressive:** Generates novel predictions subsequently confirmed
+**Degenerating:** Only explains after the fact
 
-### Integrated Witness
+**Key Question:** Which framework's core commitments more naturally predicted observed findings?
 
-The framework shows how:
-- Philosophy (logic, epistemology) points to God
-- Science (fine-tuning, complexity) points to God
-- Human experience (morality, meaning) points to God
+---
 
-All converge on the same conclusion — [consilience](Consilience-Argument).
+## Predictive Successes
 
-### Reformed Foundation
+Christian Designism has generated genuine predictive successes:
 
-Christian Designism operates from a Reformed theological base:
-- Scripture as ultimate authority
-- God's sovereignty in creation and providence
-- Human reason as dependent on divine Logos
-- Common grace enabling unbelievers to do valid science
+| Prediction | Status |
+|------------|--------|
+| Cosmic beginning (vs. eternal universe) | ✅ Confirmed (Big Bang) |
+| Logical coherence of physical reality | ✅ Confirmed (mathematics works) |
+| Soft tissue in fossils | ✅ Confirmed (unexpected by deep time) |
+| Functional "junk" DNA | ✅ Confirmed (ENCODE project) |
+| Mantle water reserves | ✅ Confirmed (ringwoodite discovery) |
+| Early galactic maturity | ✅ Confirmed (JWST observations) |
+| Origin-of-life intractability | ✅ Persists (no natural mechanism found) |
 
-## Relation to Other Views
+These were predicted by biblical framework before discovery.
 
-### vs. Classical Apologetics (Aquinas, Craig)
+---
 
-- Agrees on validity of theistic arguments
-- Adds presuppositional foundation
-- Integrates LRT's logic-first approach
+## The Baseline Problem
 
-### vs. Pure Presuppositionalism
+**Critical methodological point:** One cannot use one framework as the neutral baseline.
 
-- Agrees on transcendental grounding
-- Adds positive evidential arguments
-- Uses design evidence within presuppositional framework
+If naturalism is assumed as starting point:
+- Evidence fitting naturalism = "confirmation"
+- Evidence not fitting = "anomaly requiring explanation"
+- Theistic explanations = "ad hoc"
 
-### vs. Intelligent Design Movement
+**This is circular.** A fair evaluation asks: which framework's core commitments more naturally predict observed patterns?
 
-- Agrees on design evidence in nature
-- Adds philosophical/logical grounding
-- Explicitly Christian rather than "mere theism"
+---
 
-## Young-Earth Compatibility
+## Biblical Reliability as Foundation
 
-Christian Designism is compatible with young-earth creationism:
-- Scripture as epistemic authority
-- Design arguments don't require old earth
-- [Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model) for flood geology
+### Archaeological Confirmation
 
-## Practical Application
+Decades of archaeology have confirmed:
+- Specific kings and cities
+- Administrative structures
+- Trade networks
+- Historical events
 
-### In Dialogue
+The Tel Dan inscription provides extra-biblical evidence for the Davidic dynasty.
 
-1. Start with common ground (logic, reason)
-2. Show presuppositional dependence
-3. Present design evidence
-4. Converge on Logos/Christ
+### Inference to Extraordinary Claims
 
-### In Writing
+A source proven reliable on verifiable details gains credibility on related, harder-to-verify claims — especially when those claims are woven into the historical narrative.
 
-- Demonstrate interconnection of arguments
-- Avoid isolated proof-texting
-- Show worldview coherence
+---
+
+## The Written Record Horizon
+
+Verifiable written history spans only ~5,000 years (earliest Sumerian cuneiform ~3200 BCE).
+
+Deep-time models must explain 200,000+ years of modern humans with virtually no direct human testimony.
+
+Young-earth models align with the ~5,000-year span of known written records.
+
+---
+
+## Ontological Cost Comparison
+
+| Framework | Ontological Commitments |
+|-----------|------------------------|
+| Christian Designism | One rational Designer |
+| Naturalism | Infinite multiverses, Many-Worlds branching, inflation fields, cyclical cosmologies |
+
+**Question:** Which represents greater ontological cost?
+
+---
+
+## Key Principles
+
+### Literal Programmatic Intervention (LPI)
+
+God acts through:
+- Designed, law-governed processes
+- Scheduled interventions
+- Programmatic rather than arbitrary disruptions
+
+See [Literal Programmatic Intervention](Literal-Programmatic-Intervention) for full framework.
+
+### The Logos Connection
+
+- The Logos (John 1:1) grounds logical coherence
+- "The God who speaks" is the source of biological information
+- Rationality of nature reflects rational Creator
+
+See [Logic Realism Theory](Logic-Realism-Theory) and [Logos Syllogism](Logos-Syllogism).
+
+---
+
+## Relation to Other Frameworks
+
+### vs. Intelligent Design (ID)
+
+- ID: Minimal commitment — just "design"
+- Christian Designism: Explicitly biblical, generates specific predictions from Scripture
+
+### vs. Theistic Evolution
+
+- TE: Accepts deep time, evolution as God's method
+- Christian Designism: Maintains literal creation, challenges deep time
+
+### vs. Young-Earth Creationism
+
+- Traditional YEC: Often focuses on what's wrong with evolution
+- Christian Designism: Positive programme with predictive content
+
+---
 
 ## Further Reading
 
-- [Consilience Argument](Consilience-Argument)
+- [Literal Programmatic Intervention](Literal-Programmatic-Intervention)
+- [Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)
 - [Logic Realism Theory](Logic-Realism-Theory)
-- [Demonstratio Potissima](Demonstratio-Potissima)
-- [About oddXian](About)
+- [Consilience Argument](Consilience-Argument)
+- [Methodology](Methodology)
+
+---
+
+*Source: [god_of_the_system_revised.md](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/Christian-Designism/god_of_the_system_revised.md)*
