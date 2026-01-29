@@ -1,6 +1,6 @@
 # oddXian Apologetics Wiki
 
-Welcome to the oddXian apologetics knowledge base — rigorous Christian apologetics grounded in scriptural fidelity, logical argumentation, and classical theism.
+**CHALLENGE THE CONSENSUS** — Working out the harmony of God's Word and God's World
 
 ---
 
@@ -14,21 +14,25 @@ Welcome to the oddXian apologetics knowledge base — rigorous Christian apologe
 ## Foundational Frameworks
 
 - **[Logic Realism Theory (LRT)](Logic-Realism-Theory)** — L₃ as ontological constraints on reality
-- **[Christian Designism](Christian-Designism)** — Integrated LPI (Logic-Presupposition-Design) framework
-- **[AIDK Framework](AIDK-Framework)** — AI epistemic limitations and human-AI collaboration
+- **[Christian Designism](Christian-Designism)** — Integrated LPI framework
+- **[AIDK Framework](AIDK-Framework)** — AI epistemic limitations
+- **[Covenant and Communion](Covenant-and-Communion)** — Axiomatic-deductive systematic theology
 
 ## Creation & Origins
 
 - **[Literal Programmatic Intervention (LPI)](Literal-Programmatic-Intervention)** — Systems approach to biblical creation
-  - Multi-threaded time architecture
-  - Hydrotectonic collapse model
-  - Young-earth framework with physical mechanisms
+- **[Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)** — Flood mechanism with thermodynamic solution
+
+## Apologetic Resources
+
+- **[Biblical Slavery](Biblical-Slavery)** — Refuting the "God endorses slavery" error
+- **[Young Adult's Defense Guide](Young-Adults-Defense-Guide)** — Accessible apologetics for ages 12-18
 
 ## Reference
 
 - **[Glossary](Glossary)** — Key terms and concepts
 - **[About oddXian](About)** — Mission, author, worldview
-- **[Resources](Resources)** — Links, related projects, further reading
+- **[Resources](Resources)** — Links and further reading
 
 ---
 
@@ -44,52 +48,51 @@ Welcome to the oddXian apologetics knowledge base — rigorous Christian apologe
 
 ---
 
-## The Big Picture
-
-```
-        L₃ (Logic)
-            │
-            ▼
-    Subsistent Rationality
-            │
-            ▼
-         LOGOS ◄──── Scripture
-            │
-            ▼
-      Classical Theism
-            │
-            ▼
-    Christian Theism
-            │
-            ▼
-    Biblical Creation (LPI)
-```
-
-All roads lead to Christ — the Logos in whom all things hold together (Colossians 1:17).
-
----
-
 ## Repository Contents
 
 The [oddxian-apologetics repo](https://github.com/jdlongmire/oddxian-apologetics) contains:
 
 **Arguments & Frameworks:**
-- Consilience Argument (multiple versions, academic edition)
+- Consilience Argument (academic edition + analysis)
 - Demonstratio Potissima (refined edition)
-- Literal Programmatic Intervention (V3 + supporting docs)
-- Christian Designism
-- Continuum Model
+- Literal Programmatic Intervention (V3)
+- Hydrotectonic Collapse Model (V2.0)
+- Christian Designism ("God of the System")
+- Biblical Slavery argument
+- Covenant & Communion systematic theology
 
-**Major Documents:**
-- The Duality Argument for a Non-Contingent Mind (PDF)
-- The Logos Syllogism (PDF)
-- The Gödelian Contingency Argument V2 (PDF)
-- Covenant & Communion Systematic Theology
+**Books:**
+- Young Adult's Christian Defense Guide (~49K words)
+- Continuum Model (in development)
 
-**Supporting Materials:**
-- Multi-LLM consultations and synthesis
-- Gap analyses and improvement plans
-- Sanity check protocols
+**Major Papers (PDF):**
+- The Duality Argument for a Non-Contingent Mind
+- The Logos Syllogism
+- The Gödelian Contingency Argument V2
+
+---
+
+## The Big Picture
+
+```
+            L₃ (Logic)
+                │
+                ▼
+        Subsistent Rationality
+                │
+                ▼
+             LOGOS ◄──── Scripture
+                │
+                ▼
+          Classical Theism
+                │
+        ┌───────┴───────┐
+        ▼               ▼
+   Apologetics    Biblical Creation
+   (Consilience)       (LPI)
+```
+
+All roads lead to Christ — the Logos in whom all things hold together (Colossians 1:17).
 
 ---
 
