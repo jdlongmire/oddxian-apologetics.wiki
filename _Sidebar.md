@@ -4,7 +4,7 @@
 
 ---
 
-**Arguments**
+**Core Arguments**
 - [Consilience Argument](Consilience-Argument)
 - [Demonstratio Potissima](Demonstratio-Potissima)
 
@@ -13,6 +13,9 @@
 - [Christian Designism](Christian-Designism)
 - [AIDK Framework](AIDK-Framework)
 
+**Creation & Origins**
+- [Literal Programmatic Intervention](Literal-Programmatic-Intervention)
+
 **Reference**
 - [Glossary](Glossary)
 - [About](About)
@@ -20,4 +23,6 @@
 
 ---
 
-[oddxian.com](https://oddxian.com)
+**External**
+- [oddxian.com](https://oddxian.com)
+- [Repository](https://github.com/jdlongmire/oddxian-apologetics)
