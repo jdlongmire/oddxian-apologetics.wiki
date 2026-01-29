@@ -71,6 +71,7 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 - **[Divine Hiddenness](Divine-Hiddenness)** — Why God seems quiet (and why that's not a problem)
 - **[Problem of Evil](Problem-of-Evil)** — Comprehensive theodicy: agency, cross, hell
 - **[Science vs. Faith](Science-vs-Faith)** — Partners, not competitors; rival faiths
+- **[Incoherence of Naturalism](Incoherence-of-Atheistic-Naturalism)** — Self-defeating epistemology
 
 ### Resources
 
@@ -129,6 +130,6 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 
 ---
 
-**23 wiki pages** · **147 articles** · **Growing**
+**24 wiki pages** · **147 articles** · **Growing**
 
 *Maintained by ThinxAI 🧠*
