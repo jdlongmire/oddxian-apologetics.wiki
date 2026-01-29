@@ -1,109 +1,134 @@
-# oddXian Apologetics Wiki
+# oddXian Apologetics
 
-**CHALLENGE THE CONSENSUS** — Working out the harmony of God's Word and God's World
+**Rigorous Christian Apologetics — Challenge the Consensus**
 
 ---
 
-## Core Arguments
+## Start Here
 
-| Argument | Description | Confidence |
-|----------|-------------|------------|
-| [Consilience Argument](Consilience-Argument) | Four demonstrations converging on classical theism | ~99.97% |
-| [Demonstratio Potissima](Demonstratio-Potissima) | Performatively undeniable premises | 85-90% |
-| [Logos Syllogism](Logos-Syllogism) | Novel framing of transcendental argument | High |
-| [Duality Argument](Duality-Argument) | From metaphysical duality to necessary Mind | ~85% |
+New to oddXian? Begin with these:
+
+| If you want... | Start with... |
+|----------------|---------------|
+| The core case for God | [Consilience Argument](Consilience-Argument) |
+| Why logic proves God | [Logic Realism Theory](Logic-Realism-Theory) |
+| A young-earth framework | [Literal Programmatic Intervention](Literal-Programmatic-Intervention) |
+| Systematic theology | [Covenant and Communion](Covenant-and-Communion) |
+| Quick definitions | [Glossary](Glossary) |
+
+---
+
+## The Core Case
+
+### Primary Arguments
+
+These are the load-bearing arguments — each sufficient on its own, devastating together:
+
+| Argument | Summary | Confidence |
+|----------|---------|------------|
+| **[Consilience Argument](Consilience-Argument)** | Four independent proofs converging on classical theism | ~99.97% |
+| **[Demonstratio Potissima](Demonstratio-Potissima)** | Arguments you can't deny without presupposing | 85-90% |
+
+### Supporting Demonstrations
+
+| Argument | Summary | Confidence |
+|----------|---------|------------|
+| [Logos Syllogism](Logos-Syllogism) | Transcendental argument formalized | High |
+| [Duality Argument](Duality-Argument) | From order + activity to necessary Mind | ~85% |
 | [Gödelian Argument](Godelian-Contingency-Argument) | From incompleteness to trans-formal ground | ~60% |
 
-## Foundational Frameworks
+---
 
-- **[Logic Realism Theory (LRT)](Logic-Realism-Theory)** — L₃ as ontological constraints
-- **[Christian Designism](Christian-Designism)** — Integrated LPI framework
-- **[AIDK Framework](AIDK-Framework)** — AI epistemic limitations
+## Frameworks
 
-## Systematic Theology
+### Philosophical Foundations
+
+- **[Logic Realism Theory](Logic-Realism-Theory)** — L₃ as ontological constraints, not conventions
+- **[Christian Designism](Christian-Designism)** — God of the System, not gaps; Lakatosian analysis
+- **[AIDK Framework](AIDK-Framework)** — Why AI can't originate, only derive
+
+### Theological Foundations
 
 - **[Covenant and Communion](Covenant-and-Communion)** — Axiomatic-deductive systematic theology
-- **[Continuum Model](Continuum-Model)** — Framework for redemption, communion, separation
+- **[Continuum Model](Continuum-Model)** — Biblical framework for afterlife/eschatology
+
+---
 
 ## Creation & Origins
 
-- **[Literal Programmatic Intervention](Literal-Programmatic-Intervention)** — Systems approach to creation
-- **[Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)** — Flood mechanism
+Young-earth creationism with physical mechanisms and intellectual honesty:
 
-## Apologetic Resources
+- **[Literal Programmatic Intervention](Literal-Programmatic-Intervention)** — Systems approach to Genesis
+- **[Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)** — Flood mechanism that solves the heat problem
 
-- **[Biblical Slavery](Biblical-Slavery)** — Trajectory argument
-- **[Young Adult's Defense Guide](Young-Adults-Defense-Guide)** — Accessible apologetics (49K words)
+---
+
+## Apologetic Topics
+
+### Objections Answered
+
+- **[Biblical Slavery](Biblical-Slavery)** — Trajectory argument; why the objection fails
+- *Divine Hiddenness* — Coming soon
+- *Problem of Evil* — Coming soon
+- *Science vs. Faith* — Coming soon
+
+### Resources
+
+- **[Young Adult's Defense Guide](Young-Adults-Defense-Guide)** — Accessible apologetics for ages 12-18 (~49K words)
+
+---
 
 ## Reference
 
-- **[Glossary](Glossary)** — Key terms
-- **[About oddXian](About)** — Mission, author, worldview
-- **[Resources](Resources)** — Links and further reading
+- **[Articles](Articles)** — 147 published Substack articles, categorized
+- **[Methodology](Methodology)** — Research standards, Sanity Check Protocol
+- **[Glossary](Glossary)** — 50+ terms defined
+- **[About](About)** — Mission, author, worldview
+- **[Resources](Resources)** — External links
 
 ---
 
 ## Quick Links
 
-| Resource | Link |
-|----------|------|
-| Website | [oddxian.com](https://oddxian.com) |
-| Substack | [oddxian.substack.com](https://oddxian.substack.com) |
-| AI Research | [airesearchandphilosophy.substack.com](https://airesearchandphilosophy.substack.com) |
-| Repository | [GitHub](https://github.com/jdlongmire/oddxian-apologetics) |
+| | |
+|---|---|
+| **Website** | [oddxian.com](https://oddxian.com) |
+| **Substack** | [oddxian.substack.com](https://oddxian.substack.com) |
+| **AI Research** | [airesearchandphilosophy.substack.com](https://airesearchandphilosophy.substack.com) |
+| **GitHub** | [jdlongmire/oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) |
 
 ---
 
-## The Big Picture
+## The Vision
 
 ```
-              L₃ (Logic)
-                  │
-                  ▼
-          Subsistent Rationality
-                  │
-                  ▼
-               LOGOS ◄──── Scripture
-                  │
-                  ▼
-            Classical Theism
-                  │
-          ┌───────┴───────┐
-          ▼               ▼
-     Apologetics    Biblical Creation
-     (Consilience)       (LPI)
-          │               │
-          ▼               ▼
-    Demonstrations   Hydrotectonic
-    I, II, III, IV    Collapse
+         Scripture
+            │
+            ▼
+      LOGOS (John 1:1)
+            │
+    ┌───────┼───────┐
+    ▼       ▼       ▼
+  Logic   Design   History
+    │       │       │
+    ▼       ▼       ▼
+  L₃/LRT   LPI    Evidence
+    │       │       │
+    └───────┼───────┘
+            ▼
+    Classical Theism
+            │
+            ▼
+    Christian Theism
+            │
+            ▼
+       LIFE LIVED
 ```
 
----
-
-## Repository Contents
-
-**Arguments & Frameworks:**
-- Consilience Argument (academic + standard)
-- Demonstratio Potissima (refined)
-- Logos Syllogism (PDF)
-- Duality Argument (PDF)
-- Gödelian Contingency (PDF)
-- LPI V3 + Hydrotectonic Collapse V2.0
-- Christian Designism ("God of the System")
-
-**Theology:**
-- Covenant & Communion systematic theology
-- Continuum Model (book in development)
-
-**Apologetics:**
-- Biblical Slavery argument
-- Young Adult's Defense Guide (~49K words)
+> "Test all things; hold fast what is good." — 1 Thessalonians 5:21
 
 ---
 
-> "Test all things; hold fast what is good."  
-> — 1 Thessalonians 5:21 (ESV)
+**20 wiki pages** · **147 articles** · **Growing**
 
----
-
-*17 wiki pages · Maintained by ThinxAI 🧠*
+*Maintained by ThinxAI 🧠*
