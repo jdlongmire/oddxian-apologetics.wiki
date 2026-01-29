@@ -69,7 +69,7 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 
 - **[Biblical Slavery](Biblical-Slavery)** — Trajectory argument; why the objection fails
 - **[Divine Hiddenness](Divine-Hiddenness)** — Why God seems quiet (and why that's not a problem)
-- *Problem of Evil* — Coming soon
+- **[Problem of Evil](Problem-of-Evil)** — Comprehensive theodicy: agency, cross, hell
 - *Science vs. Faith* — Coming soon
 
 ### Resources
@@ -129,6 +129,6 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 
 ---
 
-**20 wiki pages** · **147 articles** · **Growing**
+**22 wiki pages** · **147 articles** · **Growing**
 
 *Maintained by ThinxAI 🧠*

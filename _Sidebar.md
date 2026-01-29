@@ -27,6 +27,7 @@
 **Apologetics**
 - [Biblical Slavery](Biblical-Slavery)
 - [Divine Hiddenness](Divine-Hiddenness)
+- [Problem of Evil](Problem-of-Evil)
 - [Young Adult's Guide](Young-Adults-Defense-Guide)
 
 **Reference**
