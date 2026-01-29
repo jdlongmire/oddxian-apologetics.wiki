@@ -68,7 +68,7 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 ### Objections Answered
 
 - **[Biblical Slavery](Biblical-Slavery)** — Trajectory argument; why the objection fails
-- *Divine Hiddenness* — Coming soon
+- **[Divine Hiddenness](Divine-Hiddenness)** — Why God seems quiet (and why that's not a problem)
 - *Problem of Evil* — Coming soon
 - *Science vs. Faith* — Coming soon
 
