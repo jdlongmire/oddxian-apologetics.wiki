@@ -82,7 +82,7 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 
 ## Reference
 
-- **[Articles](Articles)** — 147 published Substack articles, categorized
+- **[Articles](Articles)** — 138 converted articles (from 147 Substack), fully indexed
 - **[Methodology](Methodology)** — Research standards, Sanity Check Protocol
 - **[Glossary](Glossary)** — 50+ terms defined
 - **[About](About)** — Mission, author, worldview
@@ -131,6 +131,6 @@ Young-earth creationism with physical mechanisms and intellectual honesty:
 
 ---
 
-**25 wiki pages** · **147 articles** · **Growing**
+**25 wiki pages** · **138 articles converted** · **Growing**
 
 *Maintained by ThinxAI 🧠*
