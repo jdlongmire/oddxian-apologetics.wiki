@@ -7,12 +7,18 @@
 **Core Arguments**
 - [Consilience Argument](Consilience-Argument)
 - [Demonstratio Potissima](Demonstratio-Potissima)
+- [Logos Syllogism](Logos-Syllogism)
+- [Duality Argument](Duality-Argument)
+- [Gödelian Argument](Godelian-Contingency-Argument)
 
 **Frameworks**
 - [Logic Realism Theory](Logic-Realism-Theory)
 - [Christian Designism](Christian-Designism)
 - [AIDK Framework](AIDK-Framework)
+
+**Theology**
 - [Covenant & Communion](Covenant-and-Communion)
+- [Continuum Model](Continuum-Model)
 
 **Creation & Origins**
 - [Literal Programmatic Intervention](Literal-Programmatic-Intervention)
@@ -29,4 +35,4 @@
 
 ---
 
-[oddxian.com](https://oddxian.com) · [Repo](https://github.com/jdlongmire/oddxian-apologetics)
+[oddxian.com](https://oddxian.com)

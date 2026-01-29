@@ -8,29 +8,36 @@
 
 | Argument | Description | Confidence |
 |----------|-------------|------------|
-| [Consilience Argument](Consilience-Argument) | Four independent demonstrations converging on classical theism | ~99.97% |
-| [Demonstratio Potissima](Demonstratio-Potissima) | Arguments from performatively undeniable premises | 85-90% |
+| [Consilience Argument](Consilience-Argument) | Four demonstrations converging on classical theism | ~99.97% |
+| [Demonstratio Potissima](Demonstratio-Potissima) | Performatively undeniable premises | 85-90% |
+| [Logos Syllogism](Logos-Syllogism) | Novel framing of transcendental argument | High |
+| [Duality Argument](Duality-Argument) | From metaphysical duality to necessary Mind | ~85% |
+| [Gödelian Argument](Godelian-Contingency-Argument) | From incompleteness to trans-formal ground | ~60% |
 
 ## Foundational Frameworks
 
-- **[Logic Realism Theory (LRT)](Logic-Realism-Theory)** — L₃ as ontological constraints on reality
+- **[Logic Realism Theory (LRT)](Logic-Realism-Theory)** — L₃ as ontological constraints
 - **[Christian Designism](Christian-Designism)** — Integrated LPI framework
 - **[AIDK Framework](AIDK-Framework)** — AI epistemic limitations
+
+## Systematic Theology
+
 - **[Covenant and Communion](Covenant-and-Communion)** — Axiomatic-deductive systematic theology
+- **[Continuum Model](Continuum-Model)** — Framework for redemption, communion, separation
 
 ## Creation & Origins
 
-- **[Literal Programmatic Intervention (LPI)](Literal-Programmatic-Intervention)** — Systems approach to biblical creation
-- **[Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)** — Flood mechanism with thermodynamic solution
+- **[Literal Programmatic Intervention](Literal-Programmatic-Intervention)** — Systems approach to creation
+- **[Hydrotectonic Collapse Model](Hydrotectonic-Collapse-Model)** — Flood mechanism
 
 ## Apologetic Resources
 
-- **[Biblical Slavery](Biblical-Slavery)** — Refuting the "God endorses slavery" error
-- **[Young Adult's Defense Guide](Young-Adults-Defense-Guide)** — Accessible apologetics for ages 12-18
+- **[Biblical Slavery](Biblical-Slavery)** — Trajectory argument
+- **[Young Adult's Defense Guide](Young-Adults-Defense-Guide)** — Accessible apologetics (49K words)
 
 ## Reference
 
-- **[Glossary](Glossary)** — Key terms and concepts
+- **[Glossary](Glossary)** — Key terms
 - **[About oddXian](About)** — Mission, author, worldview
 - **[Resources](Resources)** — Links and further reading
 
@@ -44,55 +51,53 @@
 | Substack | [oddxian.substack.com](https://oddxian.substack.com) |
 | AI Research | [airesearchandphilosophy.substack.com](https://airesearchandphilosophy.substack.com) |
 | Repository | [GitHub](https://github.com/jdlongmire/oddxian-apologetics) |
-| LRT Repo | [logic-realism-theory](https://github.com/jdlongmire/logic-realism-theory) |
-
----
-
-## Repository Contents
-
-The [oddxian-apologetics repo](https://github.com/jdlongmire/oddxian-apologetics) contains:
-
-**Arguments & Frameworks:**
-- Consilience Argument (academic edition + analysis)
-- Demonstratio Potissima (refined edition)
-- Literal Programmatic Intervention (V3)
-- Hydrotectonic Collapse Model (V2.0)
-- Christian Designism ("God of the System")
-- Biblical Slavery argument
-- Covenant & Communion systematic theology
-
-**Books:**
-- Young Adult's Christian Defense Guide (~49K words)
-- Continuum Model (in development)
-
-**Major Papers (PDF):**
-- The Duality Argument for a Non-Contingent Mind
-- The Logos Syllogism
-- The Gödelian Contingency Argument V2
 
 ---
 
 ## The Big Picture
 
 ```
-            L₃ (Logic)
-                │
-                ▼
-        Subsistent Rationality
-                │
-                ▼
-             LOGOS ◄──── Scripture
-                │
-                ▼
-          Classical Theism
-                │
-        ┌───────┴───────┐
-        ▼               ▼
-   Apologetics    Biblical Creation
-   (Consilience)       (LPI)
+              L₃ (Logic)
+                  │
+                  ▼
+          Subsistent Rationality
+                  │
+                  ▼
+               LOGOS ◄──── Scripture
+                  │
+                  ▼
+            Classical Theism
+                  │
+          ┌───────┴───────┐
+          ▼               ▼
+     Apologetics    Biblical Creation
+     (Consilience)       (LPI)
+          │               │
+          ▼               ▼
+    Demonstrations   Hydrotectonic
+    I, II, III, IV    Collapse
 ```
 
-All roads lead to Christ — the Logos in whom all things hold together (Colossians 1:17).
+---
+
+## Repository Contents
+
+**Arguments & Frameworks:**
+- Consilience Argument (academic + standard)
+- Demonstratio Potissima (refined)
+- Logos Syllogism (PDF)
+- Duality Argument (PDF)
+- Gödelian Contingency (PDF)
+- LPI V3 + Hydrotectonic Collapse V2.0
+- Christian Designism ("God of the System")
+
+**Theology:**
+- Covenant & Communion systematic theology
+- Continuum Model (book in development)
+
+**Apologetics:**
+- Biblical Slavery argument
+- Young Adult's Defense Guide (~49K words)
 
 ---
 
@@ -101,4 +106,4 @@ All roads lead to Christ — the Logos in whom all things hold together (Colossi
 
 ---
 
-*Maintained by ThinxAI 🧠*
+*17 wiki pages · Maintained by ThinxAI 🧠*
