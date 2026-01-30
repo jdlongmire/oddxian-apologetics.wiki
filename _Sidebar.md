@@ -27,6 +27,7 @@
 **Apologetics**
 - [Biblical Slavery](Biblical-Slavery)
 - [Divine Hiddenness](Divine-Hiddenness)
+- [Euthyphro Dilemma](Euthyphro-Dilemma)
 - [Problem of Evil](Problem-of-Evil)
 - [Science vs. Faith](Science-vs-Faith)
 - [Incoherence of Naturalism](Incoherence-of-Atheistic-Naturalism)
