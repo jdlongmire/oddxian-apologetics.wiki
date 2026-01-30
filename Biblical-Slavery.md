@@ -156,11 +156,73 @@ The accommodation texts represent divine patience with fallen structures, not ap
 
 ---
 
+## The Theodicy Question: Why Didn't God Just Prohibit Slavery?
+
+### Stark's "Moral Compromiser" Objection
+
+Thom Stark argues that biblical accommodation reveals God as a "moral compromiser" who failed to uphold absolute standards. If slavery is evil, God should have prohibited it categorically.
+
+**Response:** This misunderstands moral pedagogy within covenant structure:
+
+1. **God stated ultimate principles clearly** (neighbor-love)
+2. **Prophets elevated these principles categorically** over institutional forms
+3. **God accommodated human immaturity in application**—within the constraint that universal enforcement would require universal destruction (violating Genesis 9:11)
+
+Stark assumes regulation implies endorsement. But God tolerated divorce (Matthew 19:8) without endorsing it. He permitted monarchy (1 Samuel 8:7-9) despite explicit disapproval. Similarly, He regulated slavery while embedding principles and prophetic critique leading to abolition.
+
+**Accommodation under covenant constraint is covenantal fidelity, not moral compromise.**
+
+---
+
+### The Delayed Recognition Objection
+
+If the trajectory was embedded and prophets made it explicit, why did it take the church 1,800 years to recognize it?
+
+Three factors explain the delay without invalidating the trajectory:
+
+**1. Trajectory hermeneutics itself required development.** The early church worked out Christological and Trinitarian doctrine before turning to social ethics. The tools for reading Scripture's embedded trajectories emerged gradually.
+
+**2. Cultural blindness and economic interests created resistance.** Just as Judah in Jeremiah 34 immediately re-enslaved the servants they'd just freed, Christians throughout history resisted costly ethical implications. Failure to apply the prophetic-Jesus hermeneutic demonstrates "hardness of heart," not absence of trajectory.
+
+**3. Parallel with other trajectories.** It took centuries to work out Galatians 3:28 ("neither male nor female") for women's roles—despite Paul stating the principle explicitly. Delayed recognition confirms rather than refutes the thesis: human moral consciousness develops slowly, resisting implications that threaten power structures.
+
+**The trajectory was present from the beginning. What developed was human willingness to face its implications.**
+
+---
+
+### Bounded Trajectory Hermeneutics
+
+To prevent trajectory hermeneutics from relativizing any uncomfortable text, three boundaries apply:
+
+**1. The trajectory must emerge from principles *the text itself identifies as foundational*.** We don't import neighbor-love; Jesus declares it the law's summation. Prophets systematically elevate justice over institutional forms.
+
+**2. Later revelation must confirm the trajectory.** Paul's condemnation of "enslavers," his "neither slave nor free" declaration, and his approach in Philemon validate the abolitionist reading anticipated by prophets.
+
+**3. The trajectory must move toward greater consistency with stated principles and prophetic requirements.** We recognize what Scripture taught from the beginning and prophets declared: you cannot love your neighbor while holding them in involuntary bondage.
+
+Within these boundaries, trajectory hermeneutics recognizes that moral principles can be genuinely present while their full implications require time to unfold—not because principles change, but because human understanding develops.
+
+---
+
+## For Biblical Authority: Accommodation ≠ Endorsement
+
+Critics assume biblical regulation implies divine endorsement. This study demonstrates that assumption is false.
+
+God can:
+- Accommodate fallen institutions
+- While simultaneously constraining them
+- While stating principles that logically exclude them
+- While raising prophets who explicitly subordinate those institutions to justice and mercy
+
+This is necessary pedagogy within Noahic covenant constraints. **Scripture's authority lies not in isolated regulations but in its coherent moral vision**—rooted in neighbor-love, confirmed by prophetic critique, leading to abolition.
+
+---
+
 ## Critics Engaged
 
-**Avalos:** Claims the Bible is irredeemably pro-slavery. This reads the law flatly, ignoring the prophetic elevation of principles over practices and Paul's citational selectivity.
+**Avalos:** Claims the Bible is irredeemably pro-slavery. This reads the law flatly, ignoring the prophetic elevation of principles over practices, Paul's citational selectivity, and the structural necessity of accommodation under the Noahic covenant.
 
-**Stark:** Claims trajectory hermeneutics is special pleading. But trajectory isn't imposed—it's embedded in the text's juxtaposition of principles and accommodations, and *explicitly stated* by the prophets.
+**Stark:** Claims trajectory hermeneutics is special pleading. But trajectory isn't imposed—it's embedded in the text's juxtaposition of principles and accommodations, *explicitly stated* by the prophets, and confirmed by Jesus's authoritative interpretation.
 
 ---
 
