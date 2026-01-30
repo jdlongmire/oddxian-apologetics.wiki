@@ -96,6 +96,22 @@ The AIDK Framework connects to Christian apologetics by:
 - Explaining why human knowing differs in kind from AI processing
 - Providing a framework for responsible AI use consistent with Christian anthropology
 
+---
+
+## Source Material
+
+This wiki page synthesizes concepts from JD Longmire's original work on AI epistemic limitations:
+
+**Primary Sources:**
+- [Why AGI Is Metaphysically Impossible](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/ai-and-technology/why-agi-is-metaphysically-impossible.md) — Core argument on origination vs. derivation and *imago Dei*
+- [The Image of God and the Impossibility of AGI](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/ai-and-technology/the-image-of-god-and-the-impossibility-of-agi.md) — Extended treatment of Christian anthropology applied to AI
+- [Logic Realism Theory Repository](https://github.com/jdlongmire/logic-realism-theory) — Foundational framework for I∞/AΩ distinctions
+
+**Substack Archive:**
+- [AI Research and Philosophy](https://airesearchandphilosophy.substack.com) — Ongoing development of AIDK concepts
+
+---
+
 ## Further Reading
 
 - [Logic Realism Theory](Logic-Realism-Theory)

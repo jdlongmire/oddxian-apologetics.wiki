@@ -307,3 +307,11 @@ The very logic that makes our world comprehensible points beyond itself, reveali
 *AI can manipulate the syntax of knowing, but it can never access the semantics of true meaning. It can simulate being, but never possess genuine subjective experience. It can be given a function, but never originate purpose.*
 
 *The gap is not one of degree. It is one of kind.*
+
+---
+
+## Source Material
+
+- **[Why AGI Is Metaphysically Impossible](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/ai-and-technology/why-agi-is-metaphysically-impossible.md)** — Core argument
+- **[The Image of God and the Impossibility of AGI](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/ai-and-technology/the-image-of-god-and-the-impossibility-of-agi.md)** — Imago Dei framework
+- **[AIDK Framework](AIDK-Framework)** — Related wiki page on AI epistemic limitations

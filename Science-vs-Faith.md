@@ -250,3 +250,11 @@ Christianity answers:
 ---
 
 *Faith and reason are not competitors. Faith provides the axioms; reason provides the structure. The question is never "faith or reason?"—it is "faith in what?"*
+
+---
+
+## Source Material
+
+- **[The Logos-Structured Reality](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/epistemology/the-logos-structured-reality.md)** — Christian knowledge framework
+- **[God of the System](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/Christian-Designism/god_of_the_system_revised.md)** — Methodological Designism
+- **[A Christian Apologist's Field Guide](https://github.com/jdlongmire/oddxian-apologetics/tree/main/books)** — Tactical deployment

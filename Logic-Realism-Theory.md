@@ -104,3 +104,11 @@ LRT includes formal proofs in **Lean** (theorem prover) demonstrating key deriva
 - [Consilience Argument](Consilience-Argument)
 - [Demonstratio Potissima](Demonstratio-Potissima)
 - [Resources](Resources)
+
+---
+
+## Source Material
+
+- **[Logic Realism Theory Repository](https://github.com/jdlongmire/logic-realism-theory)** — Full framework with Lean proofs
+- **[The Consilience Argument](https://github.com/jdlongmire/oddxian-apologetics/tree/main/arguments-frameworks/Consilience-Argument)** — Integration with apologetics
+- **[Demonstratio Potissima](https://github.com/jdlongmire/oddxian-apologetics/tree/main/arguments-frameworks/Demonstratio_Potissima)** — Logos grounding argument

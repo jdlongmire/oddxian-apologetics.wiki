@@ -217,3 +217,10 @@ God hides in order to be found by those who seek Him.
 ---
 
 *Soli Deo Gloria*
+
+---
+
+## Source Material
+
+- **[Divine Hiddenness: Why God Seems Quiet When the Evidence Is Everywhere](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/divine-hiddenness/divine-hiddenness-final.md)** — Full article
+- **[The Consilience Argument](https://github.com/jdlongmire/oddxian-apologetics/tree/main/arguments-frameworks/Consilience-Argument)** — Evidence across domains

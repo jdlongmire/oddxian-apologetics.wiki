@@ -280,3 +280,12 @@ Naturalism claims to be the intellectually responsible position. But:
 *The atheistic skeptic is like a man who denies the sun while using its light to read. He can persist in this denial only by averting his gaze from the source of illumination.*
 
 *Remove the Logos, and you don't get neutral territory. You get a system that must special-plead its way past every foundational question.*
+
+---
+
+## Source Material
+
+- **[The Incoherence of Atheistic Naturalism](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/epistemology/the-incoherence-of-atheistic-naturalism.md)** — Primary article
+- **[The Argument Naturalism Can't Answer](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/apologetics/the-argument-naturalism-cant-answer.md)** — Supplementary argument
+- **[Extraordinary Claims: Naturalism's Flaw](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/apologetics/extraordinary-claims-naturalism-flaw.md)** — "Extraordinary claims" reversal
+- **[The Structural Special Pleading of Naturalism](https://github.com/jdlongmire/oddxian-apologetics/blob/main/articles/epistemology/the-structural-special-pleading-of-naturalism.md)** — Special pleading analysis
