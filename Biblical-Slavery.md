@@ -280,4 +280,7 @@ This is necessary pedagogy within Noahic covenant constraints. **Scripture's aut
 
 ---
 
-*Source: [biblical_slavery_final_integrated.md](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/slavery-argument/biblical_slavery_final_integrated.md)*
+## Source Material
+
+- **[biblical_slavery_final_integrated.md](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/slavery-argument/biblical_slavery_final_integrated.md)** — Full academic paper
+- **[Divine Accommodation, Human Sin, and the Trajectory of Love](https://oddxian.substack.com)** — Theodicy component, "regulation is not command"

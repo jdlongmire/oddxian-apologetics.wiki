@@ -283,12 +283,25 @@ The magnitude of a rejection is determined by the value of the object rejected. 
 
 ---
 
+## Source Material
+
+This page synthesizes arguments from:
+
+- **[On the Logical Necessity of Evil and Grace](https://oddxian.substack.com)** — Full theodicy framework
+- **[Agency or Robots: Why Evil and Jesus Are Both Necessary](https://oddxian.substack.com)** — Imago Dei syllogisms, Euthyphro resolution
+- **[Imago Dei, Decree, and Desire: Why Rebellion Is Structurally Inevitable](https://oddxian.substack.com)** — Corrected Augustinian schema, Logos-Gap, grace as constitutive
+
+*Repository: [arguments-frameworks/](https://github.com/jdlongmire/oddxian-apologetics/tree/main/arguments-frameworks)*
+
+---
+
 ## Related Pages
 
 - [[Divine-Hiddenness]] — Why doesn't God make Himself more obvious?
 - [[Consilience-Argument]] — Cumulative case for classical theism
 - [[Christian-Designism]] — God of the System framework
 - [[Covenant-and-Communion]] — Systematic theology of redemption
+- [[Euthyphro-Dilemma]] — Resolution of the ancient challenge
 - [[Biblical-Slavery]] — Divine accommodation and trajectory
 
 ---

@@ -165,6 +165,16 @@ God's nature is the ground of goodness. His commands express that nature. Morali
 
 ---
 
+## Source Material
+
+This page synthesizes arguments from:
+
+- **[The Logos-Structured Reality](https://oddxian.substack.com)** — Divine simplicity, God as goodness itself
+- **[Agency or Robots: Why Evil and Jesus Are Both Necessary](https://oddxian.substack.com)** — Euthyphro resolution in theodicy context
+- **[A Christian Apologist's Field Guide](https://github.com/jdlongmire/oddxian-apologetics/tree/main/books)** — Tactical deployment, H₂O analogy
+
+---
+
 ## Related Pages
 
 - [[Problem-of-Evil]] — Theodicy framework
