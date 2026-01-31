@@ -43,4 +43,8 @@
 
 ---
 
-[oddxian.com](https://oddxian.com)
+**External Links**
+- [oddxian.com](https://oddxian.com) (Substack)
+- [GitHub Repo](https://github.com/jdlongmire/oddxian-apologetics)
+- [ThinxAI Dashboard](https://thinxai.net)
+- [AI Research](https://airesearchandphilosophy.substack.com)
